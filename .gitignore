@@ -1,0 +1,29 @@
+## Configs (never commit or push)
+rules_and_skills.md
+
+## Trained model files (large, local only, never push)
+models/
+
+## Local-only copy of the notebook (not pushed)
+Hist_with_Kaggle.ipynb
+Hist_with_Kaggle.pdf
+
+## data files (link to the Kaggle source in the README instead)
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.tif
+*.tiff
+*.zip
+
+## python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+secrets/
