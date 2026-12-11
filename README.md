@@ -10,7 +10,7 @@ This is a learning project for **research use only**. It is not a diagnostic too
 
 The dataset includes:
 - Training images and corresponding labels
-- Testing images for predictions
+- Testing images (only displayed in the notebook, not scored)
 
 Full dataset and competition details can be found on [Kaggle](https://www.kaggle.com/competitions/histopathologic-cancer-detection/data).
 
